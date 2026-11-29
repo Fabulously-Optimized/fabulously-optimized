@@ -5,6 +5,17 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 ## 26.3
 
+### 15.0.0-beta.5 (2026-11-29)
+
+- No Chat Reports is taken down on CurseForge by Mojang and therefore will no longer be in the modpack
+  - This will only affect _new versions of the modpack_; existing ones continue to include it as long as the platform allows
+  - The resource pack Chat Reporting Helper will continue to be in the modpack to inform users from within vanilla UIs
+  - See [#1205](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/1205) for details
+- Updated Entity Model Features, Entity Texture Features, Cloth Config API, Config Manager, Entity Culling, Lithium, Polytone, Remove Reloading Screen
+  - Iris is not yet updated for new Sodium, hence related mod updates are skipped
+- Updated translations for Hebrew, Polish, Chinese (Simplified)
+- If you updated from beta 4, resource packs Mod Menu Helper and Chat Reporting Helper are no longer enabled, please enable them again
+
 ### 15.0.0-beta.4 (2026-11-14)
 
 - Readded Paginated Advancements
