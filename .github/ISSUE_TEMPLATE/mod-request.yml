@@ -59,19 +59,39 @@ body:
       - Archived
   validations:
     required: false 
-    
+
 - type: input
   attributes:
-    label: Source/other link
-    description: For example, a GitHub repository. Optional.
-    placeholder: https://...
+    label: Modgrade link
+    description: If it's on CurseForge or Modrinth, it is likely also on Modgrade. Look it up on https://modgrade.com/minecraft/mods and post the link here.
+    placeholder: https://modgrade.com/minecraft/mods/...
+  validations:
+    required: false
+
+- type: dropdown
+  attributes:
+    label: Modgrade status
+    multiple: false
+    options:
+      - Unknown
+      - Passed
+      - Warning
+      - Malware
+  validations:
+    required: true
+
+- type: input
+  attributes:
+    label: Source code link
+    description: GitHub, GitLab, or any other source code repository, when available.
+    placeholder: https://github.com/...
   validations:
     required: false
 
 - type: input
   attributes:
     label: Mod file size
-    description: Can be found on CurseForge, Modrinth and GitHub releases and is used to determine mod size-purpose ratio. Write "unknown" only if there are no public versions yet. 
+    description: Can be found on releases and is used to determine mod size-purpose ratio. Write "unknown" only if there are no public versions yet. 
     placeholder: 123.45 KB
   validations:
     required: true
