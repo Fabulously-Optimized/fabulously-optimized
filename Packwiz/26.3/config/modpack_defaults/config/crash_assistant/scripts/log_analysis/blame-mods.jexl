@@ -1,6 +1,6 @@
 /* Static variables */
 
-var modpackVersion = "15.0.0-beta.5";
+var modpackVersion = "15.0.0-beta.6";
 var expectedMinecraftVersion = "26.3";
 var expectedLoader = "fabric-loader";
 var expectedLoaderVersion = "0.20.1";
@@ -77,23 +77,25 @@ Analysis.putCopiedResult("generic-message", addVariables("FO $modpackVersion$ wi
 /* Problematic mods */
 
 var problematicMods = [
-    "chloride",
-    "essential",
-    "essential-container",
-    "essential-dependencies",
-    "optifine",
-
     "cloth-api",
     "krypton",
     "notenoughcrashes",
+
+    "essential",
+    "essential-container",
+    "essential-dependencies",
+
+    "chloride",
     "vulkanmod",
     "xeno",
     "vitrail",
+    "hotwire",
 
     "forgix_multiversion_b112b482396d40159c93dd5cc501a46d",
     "geo-mod",
     "geo_mod_impl",
 
+    "optifine",
     "dawn-loader",
     "feather-loader",
 

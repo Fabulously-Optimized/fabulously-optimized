@@ -9,24 +9,20 @@ file = "config/crash_assistant/crash_assistant_localization_overrides/en_us.json
 hash = "1379dba87dafc27bb98363add32e5bb93ed9a1339b94eddf5b65b500d1d4e647"
 
 [[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
-hash = "894776d9af25cc3372c027fc36bf12a25f8558857f3461c8ea7a2c66b7a0b63c"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
-hash = "4797539126333dad662b4c329af6baa839fc38fad4cc47c3e914c8723eeec5b6"
+file = "config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
+hash = "eafeab68f416c3dfc552e09285fcb25b10de50037351fb0c62ad7211f97b2038"
 
 [[files]]
 file = "config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "1d2efc0666b7647f2072beb79a32a48e2561a923be29e05a9722537b06f32161"
+hash = "de66a45e91c5c7d55c26d22b62c8474d2cc980a53e2904719a6e8f5d1381fed7"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "85496a4e9e4948a78c335fa7fb95192474b631ac2bdbac8c7590b6e5d2035f48"
+hash = "e674aae43052e6c10a4a9c2df0b0d6c8e83a991e27f7500e077cd66c2db37087"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "bbb3a3d5837121527ca3de0e9058398901ac6f3c7d71b66d6a478a48a8543b90"
+hash = "137dcd9f81676a9b9de2a9fbe29755957f7f9861e35607ef7417c00811fb6eab"
 
 [[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
@@ -74,7 +70,7 @@ hash = "843e10d26a04448cc21dce3f7ae09aa94d5d7948d6274d44287026ef905d7eca"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
-hash = "5fb0c459310e54309f4910429c40e2583ccedaec61da2f3769210a428132338b"
+hash = "eafeab68f416c3dfc552e09285fcb25b10de50037351fb0c62ad7211f97b2038"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
@@ -118,7 +114,7 @@ hash = "7fff33a34f353a359dffb40c742e3b7091e479f158383a18700704ac41d17f8e"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "1d2efc0666b7647f2072beb79a32a48e2561a923be29e05a9722537b06f32161"
+hash = "de66a45e91c5c7d55c26d22b62c8474d2cc980a53e2904719a6e8f5d1381fed7"
 
 [[files]]
 file = "config/modpack_defaults/config/cwb.json"
@@ -138,7 +134,7 @@ hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "85496a4e9e4948a78c335fa7fb95192474b631ac2bdbac8c7590b6e5d2035f48"
+hash = "e674aae43052e6c10a4a9c2df0b0d6c8e83a991e27f7500e077cd66c2db37087"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -150,7 +146,7 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "bbb3a3d5837121527ca3de0e9058398901ac6f3c7d71b66d6a478a48a8543b90"
+hash = "137dcd9f81676a9b9de2a9fbe29755957f7f9861e35607ef7417c00811fb6eab"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -207,7 +203,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterblockentities.pw.toml"
-hash = "d83807e7c8c5a521fb33155e13e8625ce915232cab7dc4976ae5b2b2de841657"
+hash = "488e28553304810199b14db026355124cdadfb648017fb4c941bcf3e43929d62"
 metafile = true
 
 [[files]]
@@ -272,7 +268,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity_model_features.pw.toml"
-hash = "74439cb768f9e7fc9deafd17abefe3a6599adf18d3c40cfb911d09c142a48433"
+hash = "13914cc17de0eb12966509ebe8217547215379b594c18e240882eda57fa5ecdb"
 metafile = true
 
 [[files]]
@@ -287,12 +283,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "927efb6a747db25688ab01ee6de6418eb834f27a286091551c03335fb6d3f67d"
+hash = "0f60e911097f149c173c2bbc99ce775b6ca53c5433e67cbf0007e3d59dd67ad9"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "9d4ccf120e48f5c7314a6aeb9fcf4d0421841bce5f90d77625024e7763ea1d65"
 metafile = true
 
 [[files]]
@@ -317,7 +313,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "50237b503f126ada2970c1005f890f1456904166d58d2e134fb029c8ebe12341"
+hash = "fba2ca8e9e8e87128c99da2a00310e26ab0c5530ce6bbc49bf040d813563defd"
 metafile = true
 
 [[files]]
@@ -357,7 +353,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "5a6998e1f7a8dc87e9c4952262fd1c1bc95d4f7b499016cc31d2c69c66686e9e"
+hash = "c52ffdf39fa10ebf236909cada5856ba581ba46abc2867ceb485caec81720025"
 metafile = true
 
 [[files]]
@@ -367,7 +363,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "700a35c636fe63c53a3ce27df3d2a7b0b8982a5762099ff1a043d06f8129b3d2"
+hash = "d69cb7131cbbd4fa2bd156b860640b38301f70772039aa468e00ddf4cc12de04"
 metafile = true
 
 [[files]]
@@ -397,7 +393,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "66b148b6999f46ab1f1a47d0818808b2d192b91809748b378a882e9c6160d221"
+hash = "26fa08e81a509474e4a0ddedcdfad94f329282e1e61cdfc96409f828bc693a9f"
 metafile = true
 
 [[files]]
@@ -417,12 +413,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "b0fc18ff390790bfaab90f2aa2e7510c944879f6640b630f282ac9dcb969ad2c"
+hash = "39df0d6ada5d685e7398a912ea9a8f344b93f0173355c1239a30c5fa23c79840"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "d56bb105cb332a73e9134318f0e12d600c8f939d0b9c909cc901d61ac65b4fba"
+hash = "372cde720d58efccdab43c1551e7ca78febd766a97c81da7230a6b1a3ec80f8f"
 metafile = true
 
 [[files]]
@@ -442,18 +438,14 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/Chat_Reporting_Helper.pw.toml"
-hash = "e2d57ef01f6799ed1058850657611905d9491cf381278d7c540fc00e473e1492"
+hash = "998d8177cd0375e70f960cf86d3b7986f7411212365e491827ef5085e242dc55"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Mod Menu Helper.zip"
-hash = "18aa6d7b2934580784aa70cb14087e2c6d7d64c93cccbb1af5c715370b67ed18"
-
-[[files]]
 file = "resourcepacks/ModMenuHelper.zip"
-hash = "a9d7074bab8055e7d21b2cf65077f05ef80a2aeb783e3791eba193864a9bdf89"
+hash = "24e362548be3d94e15fed05ef6cae5f9ea9d9679b6f3986ed60d667a6ebe0397"
 
 [[files]]
 file = "resourcepacks/Translations_for_Sodium.pw.toml"
-hash = "a492b4d861f9afe4bfe6a38b13948c088ebca186fccb29809743eb12baa5be28"
+hash = "5d9cbd77eea9b94b1ad73cb4e498efeaf1119b1d523914f406f4fee761e36388"
 metafile = true

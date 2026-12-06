@@ -5,6 +5,14 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 ## 26.3
 
+### 15.0.0-beta.6 (2026-12-06)
+
+- Updated Entity Model Features, Better Block Entities, Fabric API, Fabric Language Kotlin, Iris Shaders, Mod Menu, MoreCulling, Reese's Sodium Options, Sodium, Sodium Extra
+  - Major updates to Sodium and Iris mean there should be less crashes and glitches, but may be incompatibilities with mods added by you
+- Chat Reporting Helper resource pack got a major update with simplified phrasing
+- Updated Crash Assistant mod blaming script
+- Updated Estonian, Hebrew, Russian translations
+
 ### 15.0.0-beta.5 (2026-11-29)
 
 - No Chat Reports is taken down on CurseForge by Mojang and therefore will no longer be in the modpack
