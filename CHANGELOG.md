@@ -1,6 +1,18 @@
 # Fabulously Optimized changelog
 This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized). See the [version support FAQ](https://wiki.download.fo/version-support).
 
+# Deep Freeze (16.x.x)
+
+## 26.4
+
+### 16.0.0-alpha.1 (2026-12-09)
+
+Time to start testing the Deep Freeze! Or maybe Deep Burn, as Vulkan is now the default where supported.
+
+- Updated Entity Model Features, Entity Texture Features, Better Block Entities, Cape Provider, Cloth Config API, Config Manager, Controlify, Crash Assistant, Debugify, Dynamic FPS, Entity Culling, Fabric API, Forge Config API Port, ImmediatelyFast, Ixeris, LambDynamicLights, Lithium, Main Menu Credits, Mod Menu, MoreCulling, Reese's Sodium Options, Renice Shot, Sodium, Sodium Extra, YetAnotherConfigLib, Zoomify
+- Temporarily removed: Animatica Refabricated, e4mc, FastQuit, Iris, Language Reload, ModernFix-mVUS, OptiGUI, Paginated Advancements, Puzzle, Polytone, Remove Reloading Screen, Skyboxify, Sodium Shadowy Path Blocks
+  - Iris has an update, but there a critical bug was found with AMD graphics cards, so it was not included for now
+
 # Wilderness Bound (15.x.x)
 
 ## 26.3

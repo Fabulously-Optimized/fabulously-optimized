@@ -4,14 +4,14 @@
             "cachedName": "Minecraft",
             "cachedRequires": [
                 {
-                    "suggests": "3.4.3",
+                    "suggests": "3.4.3-mojang",
                     "uid": "org.lwjgl3"
                 }
             ],
-            "cachedVersion": "26.3",
+            "cachedVersion": "26.4",
             "important": true,
             "uid": "net.minecraft",
-            "version": "26.3"
+            "version": "26.4"
         },
         {
             "cachedConflicts": [
@@ -20,23 +20,25 @@
                 }
             ],
             "cachedName": "LWJGL 3",
-            "cachedVersion": "3.4.3",
+            "cachedVersion": "3.4.3-mojang",
+            "cachedVolatile": true,
             "dependencyOnly": true,
             "uid": "org.lwjgl3",
-            "version": "3.4.3"
+            "version": "3.4.3-mojang"
         },
         {
             "cachedName": "Intermediary Mappings",
             "cachedRequires": [
                 {
-                    "equals": "26.3",
+                    "equals": "26.4",
                     "uid": "net.minecraft"
                 }
             ],
-            "cachedVersion": "26.3",
+            "cachedVersion": "26.4",
+            "cachedVolatile": true,
             "dependencyOnly": true,
             "uid": "net.fabricmc.intermediary",
-            "version": "26.3"
+            "version": "26.4"
         },
         {
             "cachedConflicts": [
