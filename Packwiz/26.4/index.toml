@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/controlify/controlify.json"
+hash = "9f5c5f742f12d527a215d81c6a1c8d6e803fdc5e1c67a40f59f9c6601c1f7fb0"
+
+[[files]]
 file = "config/crash_assistant/config.toml"
 hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
 
@@ -10,15 +14,15 @@ hash = "1379dba87dafc27bb98363add32e5bb93ed9a1339b94eddf5b65b500d1d4e647"
 
 [[files]]
 file = "config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "d584a8af040f62d94d7e9908a87dee18d8f9a97470221597184b29c42099f118"
+hash = "6b6628ff26eafe63cb2aa89891312a530b0fee406c180398405684570fd10ecf"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "90cd9949424d6b85bdc6ee8d06a010b0c2b5d795e642eb10e72c7b494a094cd4"
+hash = "97e97b9da60b70253ec6d36f61da377bb300a89065c2d311dffe429ea0d47911"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "4fb4b04229f5a39f57eddb84cee097d5260400bb88a04c2021528e50216bc28b"
+hash = "6225dadec35226f7637daa70367a78b790925bcff4454b58bae509dc95fd6999"
 
 [[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
@@ -35,6 +39,10 @@ hash = "8aaf74864043e08741cc3c60f3ffe0d9aaf1fe757f111bb41064fb580d25bdf1"
 [[files]]
 file = "config/modpack_defaults/config/cape-provider/config.json"
 hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
+
+[[files]]
+file = "config/modpack_defaults/config/controlify/controlify.json"
+hash = "9f5c5f742f12d527a215d81c6a1c8d6e803fdc5e1c67a40f59f9c6601c1f7fb0"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
@@ -110,7 +118,7 @@ hash = "7fff33a34f353a359dffb40c742e3b7091e479f158383a18700704ac41d17f8e"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "d584a8af040f62d94d7e9908a87dee18d8f9a97470221597184b29c42099f118"
+hash = "6b6628ff26eafe63cb2aa89891312a530b0fee406c180398405684570fd10ecf"
 
 [[files]]
 file = "config/modpack_defaults/config/cwb.json"
@@ -130,7 +138,7 @@ hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "15f9711c976ca6a6cc1dba3450f2cc4c2936787b0384f5e8bd247ef1d6bf2b19"
+hash = "97e97b9da60b70253ec6d36f61da377bb300a89065c2d311dffe429ea0d47911"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -142,7 +150,7 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "4fb4b04229f5a39f57eddb84cee097d5260400bb88a04c2021528e50216bc28b"
+hash = "6225dadec35226f7637daa70367a78b790925bcff4454b58bae509dc95fd6999"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -191,6 +199,11 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 [[files]]
 file = "config/modpack_defaults/options.txt"
 hash = "274e72e3530d255d5a1d9945ee6e959e2b6687fc6b5d90d516fec7928cc53b94"
+
+[[files]]
+file = "mods/animatica.pw.toml"
+hash = "f19f813e13c90865e2e3ebbe193e1b646784513264977e7ab7917aeff20dd575"
+metafile = true
 
 [[files]]
 file = "mods/betterblockentities.pw.toml"
@@ -269,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "07a865bd4b097da33907a96b395817ab3fa32cbc116eaa829f67c8ad7fc12c89"
+hash = "63b085c022956e51620f8377b37fdbb4b4c162501b32aaf99b479537d2f462d3"
 metafile = true
 
 [[files]]
@@ -290,6 +303,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "6e30df78e0799bdf445b89f5f322dcf6209d0655480244c4cb67d1d1e7b9e462"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "71e847e93b3e14f0d7ba1bbaea77b0a11961c9436f6aea5408d0c9d9755d67ba"
 metafile = true
 
 [[files]]
@@ -315,6 +333,11 @@ metafile = true
 [[files]]
 file = "mods/mixintrace.pw.toml"
 hash = "a13fa8f7221af527247ba4d9e1a13b85b98d65f210fbe1f7be5441980e02ae19"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "c3461c1b99eed6c6d6bb5bcf6b51a5e571e588b16890b9d49dd27504b3644b7e"
 metafile = true
 
 [[files]]

@@ -5,6 +5,18 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 ## 26.4
 
+### 16.0.0-alpha.2 (2026-12-10)
+
+Note that Minecraft 26.4.1 will be released soon with Realms and Vulkan fixes.
+
+- Readded Animatica Refabricated, Iris Shaders, ModernFix-mVUS
+  - Iris has returned with fixes and Vulkan support! AMD GPUs will use OpenGL for now due to driver issues. 
+- Updated Fabric API
+- Disabled Steam API (Steam Controller and Steam Deck support) in Controlify by default
+  - The way this works is by adding "Spacewar" to your Steam games and launching it, that can cause a lot of confusion
+  - This only affects Controlify 4.0.0+, older versions of the modpack are unaffected for now and will get the option change when Controlify gets updated there
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone, Remove Reloading Screen, Skyboxify, Sodium Shadowy Path Blocks
+
 ### 16.0.0-alpha.1 (2026-12-09)
 
 Time to start testing the Deep Freeze! Or maybe Deep Burn, as Vulkan is now the default where supported.

@@ -1,7 +1,7 @@
 {
     "formatVersion": 1,
     "game": "minecraft",
-    "versionId": "16.0.0-alpha.1",
+    "versionId": "16.0.0-alpha.2",
     "name": "Fabulously Optimized",
     "files": [
         {
@@ -78,6 +78,21 @@
                 "https://cdn.modrinth.com/data/p8RJPJIC/versions/upAnM8Nf/Ixeris-4.7.0%2B26.4-fabric.jar"
             ],
             "fileSize": 769442
+        },
+        {
+            "path": "mods/animatica-0.7.1-beta.1-26.4-fabric.jar",
+            "hashes": {
+                "sha1": "86919d7c8bd1212c2b5ff92a71efbd620ec93594",
+                "sha512": "1b2398ffc879f34342fa808d742ae3dd384edb20411f9c54987ab2d075e50a8eadde028cae35dc72cd62ddf87429ba33e0e7fd713bac1441a098ed466613488b"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "downloads": [
+                "https://cdn.modrinth.com/data/xEyZuswh/versions/iyi0CbQ7/animatica-0.7.1%2Bbeta.1%2B26.4-fabric.jar"
+            ],
+            "fileSize": 132810
         },
         {
             "path": "mods/bbe-fabric-1.4.1-mc26.4.jar",
@@ -260,19 +275,19 @@
             "fileSize": 1525850
         },
         {
-            "path": "mods/fabric-api-0.169.3-26.4.jar",
+            "path": "mods/fabric-api-0.169.3-26.4.1.jar",
             "hashes": {
-                "sha1": "ede5bb9554c0e693211e94fd600bc047c40cc0f4",
-                "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55"
+                "sha1": "c78fa309a80ee1b928fd17342a180045b8813752",
+                "sha512": "52c7b3b5d2e330263b360bce39d0f58d3455791533c7cdc9c2a85fc788be95f5676d94adca997102656cb8d2eb71187ab46ea292f0ff95dba7302c8cc11c5280"
             },
             "env": {
                 "client": "required",
                 "server": "required"
             },
             "downloads": [
-                "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3%2B26.4.jar"
+                "https://cdn.modrinth.com/data/P7dR8mSH/versions/s9L6Wwgj/fabric-api-0.169.3%2B26.4.1.jar"
             ],
-            "fileSize": 1838436
+            "fileSize": 1838714
         },
         {
             "path": "mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
@@ -318,6 +333,21 @@
                 "https://cdn.modrinth.com/data/ohNO6lps/versions/LzFEvKH9/forgeconfigapiport-v26.4.1-mc26.4.x%2Bfabric.jar"
             ],
             "fileSize": 607951
+        },
+        {
+            "path": "mods/iris-fabric-1.12.4-mc26.4.jar",
+            "hashes": {
+                "sha1": "5f0fa6765538422f32fd03f8145f7fd99ea16c81",
+                "sha512": "fa6d570ea23344e18ae9411fa6d15a6bd5271dead1a246ea6a65160555b399d05da444d4ee44a3f2eb1a08af4f327e38c621c57247b296deda3ed36ff7619cae"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "downloads": [
+                "https://cdn.modrinth.com/data/YL57xq9U/versions/ZPKMScvh/iris-fabric-1.12.4%2Bmc26.4.jar"
+            ],
+            "fileSize": 3346045
         },
         {
             "path": "mods/lambdynamiclights-4.14.0-26.4.jar",
@@ -378,6 +408,21 @@
                 "https://cdn.modrinth.com/data/Ok6FyXJ9/versions/j3SeQVjR/mixintrace-1.0-26.1-universal.jar"
             ],
             "fileSize": 7167
+        },
+        {
+            "path": "mods/modernfix-5.27.21-build.2.jar",
+            "hashes": {
+                "sha1": "41b2376fb6221c5ca151d1e679701fd66fcae78f",
+                "sha512": "7813aebb63c34ee8045d53f7bf675ab551fa41f2ab2ee1e63c4522e7156039f9a39fa7c3a558a0167b248a36722cd26f356608237915dad7bfe4bdbb932b1f05"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "downloads": [
+                "https://cdn.modrinth.com/data/TjSm1wrD/versions/lB1uuXj7/modernfix-5.27.21-build.2.jar"
+            ],
+            "fileSize": 1179904
         },
         {
             "path": "mods/modmenu-22.0.0-rc.1.jar",
