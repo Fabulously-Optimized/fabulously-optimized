@@ -1,20 +1,6 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7Простое объяснение системы жалоб с иконками§r",
     "chat.disabled.profile.moreInfo": "§cЧат ограничен настройками профиля.§r В Minecraft 26+ вы можете читать чат и использовать команды.",
-    "restrictions_screen.permission.receive_player_messages.denied": "§6Вы можете получать сообщения от игроков на большинстве серверов (если чат показывается)§r",
-    "chat.tag.modified": "На это сообщение игрока можно пожаловаться в Mojang, но оно было модифицировано сервером. Оригинальное сообщение:",
-    "chat.tag.not_secure": "На это сообщение игрока невозможно пожаловаться в Mojang.",
-    "chat.tag.system": "На данное серверное или сообщение игрока, невозможно пожаловаться в Mojang.",
-    "chat.tag.system_single_player": "На данное серверное или сообщение игрока, невозможно пожаловаться в Mojang.",
     "multiplayer.unsecureserver.toast.title": "Жалобы в чате опциональны на этом сервере",
-    "multiplayer.unsecureserver.toast": "Игроки могут использовать моды, чтобы сделать жалобу в Mojang на их сообщения невозможной",
-    "gui.socialInteractions.tooltip.report": "Пожаловаться на игрока в Mojang",
     "gui.socialInteractions.narration.report": "Пожаловаться на игрока %s в Mojang",
-    "gui.socialInteractions.tooltip.report.disabled": "Жалобы в Mojang в данный момент недоступны.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "Этот игрок или сервер сделали жалобу в Mojang на их сообщения невозможной.",
-    "gui.abuseReport.message": "Где вы наблюдали непристойное поведение?\nЭто поможет Mojang в расследовании вашего дела.\nЭти жалобы не видны администраторам сервера.",
-    "gui.chatReport.describe": "Подробности помогут Mojang принять правильное решение. Эта жалоба не видна администрации сервера.",
-    "gui.abuseReport.describe": "Подробности помогут Mojang принять правильное решение. Эта жалоба не видна администрации сервера.",
-    "options.onlyShowSecureChat": "Скрыть изменённый чат",
-    "options.onlyShowSecureChat.tooltip": "Скрывает сообщения от игроков, которые отключили жалобы в Mojang на их сообщения."
+    "options.onlyShowSecureChat": "Скрыть изменённый чат"
 }
