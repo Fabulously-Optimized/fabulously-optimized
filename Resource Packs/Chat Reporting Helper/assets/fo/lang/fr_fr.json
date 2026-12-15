@@ -1,18 +1,5 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7Explication du signalement du chat avec des d'icônes simples§r",
-    "chat.tag.modified": "Message d'un joueur signalable à Mojang, mais qui a été modifié par le serveur. Original :",
-    "chat.tag.not_secure": "Message d'un joueur non signalable à Mojang.",
-    "chat.tag.system": "Message d'un joueur ou du serveur non signalable à Mojang.",
-    "chat.tag.system_single_player": "Message d'un joueur ou du serveur non signalable à Mojang.",
     "multiplayer.unsecureserver.toast.title": "Le signalement du chat est facultatif",
-    "multiplayer.unsecureserver.toast": "Les joueurs peuvent utiliser des mods pour que leurs messages ne soient pas signalable à Mojang.",
-    "gui.socialInteractions.tooltip.report": "Signaler un joueur à Mojang",
     "gui.socialInteractions.narration.report": "Signaler le joueur %s à Mojang",
-    "gui.socialInteractions.tooltip.report.disabled": "Le signalement de joueur de Mojang est actuellement indisponible.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "Ce joueur ou serveur a rendu ses messages non signalables à Mojang.",
-    "gui.abuseReport.message": "Où avez-vous observé le comportement inapproprié ?\nCela aidera Mojang à investiguer sur votre cas.\nCes rapports ne sont pas vus par les administrateurs du serveur.",
-    "gui.chatReport.describe": "Partager des détails aidera Mojang à prendre une décision éclairée. Ce signalement n'est pas visible pour les administrateurs du serveur.",
-    "gui.abuseReport.describe": "Partager des détails aidera Mojang à prendre une décision éclairée. Ce signalement n'est pas visible pour les administrateurs du serveur.",
-    "options.onlyShowSecureChat": "Cache le chat moddé",
-    "options.onlyShowSecureChat.tooltip": "Masque les messages des joueurs qui empêchent le signalement de leur chat à Mojang."
+    "options.onlyShowSecureChat": "Cache le chat moddé"
 }
