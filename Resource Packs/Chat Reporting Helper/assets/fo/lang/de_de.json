@@ -1,16 +1,5 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7Erklärt Chat-Meldungen mit simplen Sätzen und Symbolen§r",
-    "chat.tag.modified": "Spielernachricht, die an Mojang gemeldet werden kann, aber vom Server geändert wurde. Original:",
-    "chat.tag.not_secure": "Spielernachricht, die nicht an Mojang gemeldet werden kann.",
-    "chat.tag.system": "Nachricht von Server oder Spieler, die nicht an Mojang gemeldet werden kann.",
-    "chat.tag.system_single_player": "Nachricht von Server oder Spieler, die nicht an Mojang gemeldet werden kann.",
     "multiplayer.unsecureserver.toast.title": "Chat-Melden ist optional",
-    "multiplayer.unsecureserver.toast": "Spieler können mit Mods das Melden ihre Nachrichten an Mojang verhindern",
-    "gui.socialInteractions.tooltip.report": "Spieler an Mojang melden",
     "gui.socialInteractions.narration.report": "Spieler %s an Mojang melden",
-    "gui.socialInteractions.tooltip.report.disabled": "Mojangs Chat-Melde-Funktion ist derzeit nicht verfügbar.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "Dieser Spieler oder Server hat das Chat-Melden an Mojang deaktiviert.",
-    "gui.chatReport.describe": "Das Teilen von Details wird Mojang dabei helfen, eine fundierte Entscheidung zu treffen. Denken Sie daran, dass diese Berichte nicht von Server-Administratoren gesehen werden können.",
-    "options.onlyShowSecureChat": "Gemoddeten Chat ausblenden",
-    "options.onlyShowSecureChat.tooltip": "Versteckt Nachrichten von Spielern, die ihren Chat für Mojang unmeldbar gemacht haben."
+    "options.onlyShowSecureChat": "Gemoddeten Chat ausblenden"
 }
