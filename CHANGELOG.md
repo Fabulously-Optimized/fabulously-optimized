@@ -5,6 +5,15 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 ## 26.4
 
+### 16.0.0-alpha.3 (2026-12-15)
+
+- Readded Skyboxify, Sodium Shadowy Path Blocks
+- Updated Cloth Config API, Controlify, Fabric API, Forge Config API Port, Ixeris, LambDynamicLights, ModernFix-mVUS, Renice Shot
+- Removed Controlify config defaults
+  - Controlify updated and now the Steam API is provided as an opt-in prompt with clear description
+- Updated Hebrew, Malay (Latin and Jawi) translation
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone, Remove Reloading Screen
+
 ### 16.0.0-alpha.2 (2026-12-10)
 
 Note that Minecraft 26.4.1 will be released soon with Realms and Vulkan fixes.

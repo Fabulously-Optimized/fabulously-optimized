@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/controlify/controlify.json"
-hash = "9f5c5f742f12d527a215d81c6a1c8d6e803fdc5e1c67a40f59f9c6601c1f7fb0"
-
-[[files]]
 file = "config/crash_assistant/config.toml"
 hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
 
@@ -14,15 +10,15 @@ hash = "1379dba87dafc27bb98363add32e5bb93ed9a1339b94eddf5b65b500d1d4e647"
 
 [[files]]
 file = "config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "6b6628ff26eafe63cb2aa89891312a530b0fee406c180398405684570fd10ecf"
+hash = "98c02a8004f0fb24b766aae1d7ec2023274c2fc29ac2a76f2941c0f9e778b40e"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "97e97b9da60b70253ec6d36f61da377bb300a89065c2d311dffe429ea0d47911"
+hash = "48e32f6073baa2f05d8127288eb11ff8b6e54cbc8f73d420a8b2b7d3191a6ab4"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "6225dadec35226f7637daa70367a78b790925bcff4454b58bae509dc95fd6999"
+hash = "948f0adc4456297810b83938fe376d748c0cd15e33cf2a768eceab0cd11bf056"
 
 [[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
@@ -39,10 +35,6 @@ hash = "8aaf74864043e08741cc3c60f3ffe0d9aaf1fe757f111bb41064fb580d25bdf1"
 [[files]]
 file = "config/modpack_defaults/config/cape-provider/config.json"
 hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
-
-[[files]]
-file = "config/modpack_defaults/config/controlify/controlify.json"
-hash = "9f5c5f742f12d527a215d81c6a1c8d6e803fdc5e1c67a40f59f9c6601c1f7fb0"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
@@ -118,7 +110,7 @@ hash = "7fff33a34f353a359dffb40c742e3b7091e479f158383a18700704ac41d17f8e"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "6b6628ff26eafe63cb2aa89891312a530b0fee406c180398405684570fd10ecf"
+hash = "98c02a8004f0fb24b766aae1d7ec2023274c2fc29ac2a76f2941c0f9e778b40e"
 
 [[files]]
 file = "config/modpack_defaults/config/cwb.json"
@@ -138,7 +130,7 @@ hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "97e97b9da60b70253ec6d36f61da377bb300a89065c2d311dffe429ea0d47911"
+hash = "48e32f6073baa2f05d8127288eb11ff8b6e54cbc8f73d420a8b2b7d3191a6ab4"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -150,7 +142,7 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "6225dadec35226f7637daa70367a78b790925bcff4454b58bae509dc95fd6999"
+hash = "948f0adc4456297810b83938fe376d748c0cd15e33cf2a768eceab0cd11bf056"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -227,7 +219,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "d089d3f821c0f77de51fd89ee1007c0d602d38b316647925cddc13a0107cdc62"
+hash = "1373a80265e6a8c830d165be9befb00a067b00a43032c460a8e37b4ed9217d35"
 metafile = true
 
 [[files]]
@@ -242,7 +234,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "2a36f8b6746fac0fbcef83e53eda826a9dd5f391a602bfaf43b486fafd029ba2"
+hash = "ca8c536e0aeaed2ee16f434a00a00e9070204929ad854b035b6f7c857b59ed98"
 metafile = true
 
 [[files]]
@@ -282,7 +274,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "63b085c022956e51620f8377b37fdbb4b4c162501b32aaf99b479537d2f462d3"
+hash = "fb8ec040dd2017886b5469bf4a601eae4935b4b4889b2d843460d1879c300b8d"
 metafile = true
 
 [[files]]
@@ -297,7 +289,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgeconfigapiport.pw.toml"
-hash = "8fa336e71ce777feb9119132675ca86fbc3c6e19a87e8a80ea834016fac67729"
+hash = "74342e8d2895c12b0486bd8ea5978a4616d65e14dbf690f2e7ae472ad5d1b881"
 metafile = true
 
 [[files]]
@@ -312,12 +304,12 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "335e8b84d5582a0a08d0588140b00e10f3fef65e494d2601fb1aff126b65e64d"
+hash = "335d725feeb0af668a710e499e4c8f6d492bcb84992b290a1c63be38ca30a9e0"
 metafile = true
 
 [[files]]
 file = "mods/lambdynlights.pw.toml"
-hash = "2182095821d4560d00f067c69f4ad10ceb5451aeb6938e896a7fb909cdf78e8c"
+hash = "e4ca770ef43bd47a14a8a2d50d22ed4c50baf14a7471a87fc78a0c2f31fce135"
 metafile = true
 
 [[files]]
@@ -337,7 +329,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "c3461c1b99eed6c6d6bb5bcf6b51a5e571e588b16890b9d49dd27504b3644b7e"
+hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
 metafile = true
 
 [[files]]
@@ -367,7 +359,12 @@ metafile = true
 
 [[files]]
 file = "mods/renice-shot.pw.toml"
-hash = "bb3abcca07fd0385e43a8ea5389da8000b3a309ca120262ab008748be29f4985"
+hash = "0ffe254b2c08f2f847c25f7ebd6869ce31645b925c0f3157adf33911b64a1847"
+metafile = true
+
+[[files]]
+file = "mods/skyboxify.pw.toml"
+hash = "d96f240e59e6ab8e11b82297a5e5911d3015dd356e50fd32790dfcbc8be1e5ea"
 metafile = true
 
 [[files]]
@@ -378,6 +375,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "5cac475e7fd01fa32e5b9cee50ba3351c88e3e2bb59939f7be7a12c5b8efe9a0"
+metafile = true
+
+[[files]]
+file = "mods/sspb.pw.toml"
+hash = "4c929ec78009efee263627b0600693dfe7914b20dcd052d2bcf84a9174bdb942"
 metafile = true
 
 [[files]]
@@ -392,14 +394,14 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/Chat_Reporting_Helper.pw.toml"
-hash = "998d8177cd0375e70f960cf86d3b7986f7411212365e491827ef5085e242dc55"
+hash = "3da479a3177ec6c2fd651bfb3adc67fe74b970847bb1a8e824654d170454fc9b"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ModMenuHelper.zip"
-hash = "1664550d40489cf246637a18624bb08009ba4d509760e0ffa8c3f6ecdba06f88"
+hash = "ac4056fa5dcac475a0ac63c6924cc2ced01620808b9c8c9be122ab4dcb6efb21"
 
 [[files]]
 file = "resourcepacks/Translations_for_Sodium.pw.toml"
-hash = "7e6b7108bc231026a8b79568d6fa9eadcc84ff2778eee9d359fcbadaa23791f7"
+hash = "178f71a65ddbd8c836050355e5c0411a660f19242502cfcb7c50d3f7f35b2d42"
 metafile = true
