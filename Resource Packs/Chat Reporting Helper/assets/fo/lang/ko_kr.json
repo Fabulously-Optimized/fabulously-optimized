@@ -1,18 +1,5 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7간단한 문구와 아이콘으로 채팅 신고를 설명합니다§r",
-    "chat.tag.modified": "Mojang에 신고할 수 있지만 서버에서 수정한 플레이어 채팅입니다. 원본:",
-    "chat.tag.not_secure": "Mojang에 신고할 수 없는 플레이어 채팅입니다.",
-    "chat.tag.system": "Mojang에 신고할 수 없는 서버 또는 플레이어 채팅입니다.",
-    "chat.tag.system_single_player": "Mojang에 신고할 수 없는 서버 또는 플레이어 채팅입니다.",
     "multiplayer.unsecureserver.toast.title": "채팅 신고는 선택 사항입니다",
-    "multiplayer.unsecureserver.toast": "플레이어는 모드를 사용하여 Mojang에게 채팅을 신고할 수 없게 할 수 있습니다.",
-    "gui.socialInteractions.tooltip.report": "플레이어 신고",
     "gui.socialInteractions.narration.report": "%s 신고",
-    "gui.socialInteractions.tooltip.report.disabled": "현재 Mojang의 플레이어 신고 기능을 사용할 수 없습니다.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "이 플레이어 또는 서버가 Mojang에게 채팅을 신고할 수 없게 만들었습니다.",
-    "gui.abuseReport.message": "어디에서 나쁜 행동을 목격하셨나요?\n이렇게 하면 Mojang이 사건을 조사하는 데 도움이 될 것입니다.\n이 신고는 서버 관리자가 볼 수 없습니다.",
-    "gui.chatReport.describe": "세부 정보를 공유하면 Mojang이 정보에 대한 결정을 내리는 데 도움이 됩니다. 신고 내용은 서버 관리자가 볼 수 없습니다.",
-    "gui.abuseReport.describe": "세부 정보를 공유하면 Mojang이 정보에 대한 결정을 내리는 데 도움이 됩니다. 신고 내용은 서버 관리자가 볼 수 없습니다.",
-    "options.onlyShowSecureChat": "수정된 채팅 숨기기",
-    "options.onlyShowSecureChat.tooltip": "Mojang에 신고할 수 없도록 수정한 플레이어의 채팅을 숨깁니다."
+    "options.onlyShowSecureChat": "수정된 채팅 숨기기"
 }
