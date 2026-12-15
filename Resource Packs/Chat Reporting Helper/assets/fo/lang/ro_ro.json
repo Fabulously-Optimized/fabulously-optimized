@@ -1,20 +1,6 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7Sistem de raportare mai simplu pe chat§r",
     "chat.disabled.profile.moreInfo": "§Conversația este restricționată de setările profilului.§r În Minecraft 26+ puteți citi conversația și puteți utiliza comenzi.",
-    "restrictions_screen.permission.receive_player_messages.denied": "§6Puteți primi mesaje de la jucători în majoritatea serverelor (dacă chat-ul este afișat)§r",
-    "chat.tag.modified": "Mesaj al jucătorului care poate fi raportat către Mojang, dar care a fost modificat de server. Original:",
-    "chat.tag.not_secure": "Mesajul jucătorului care nu poate fi raportat lui Mojang.",
-    "chat.tag.system": "Mesaj al serverului sau mesaj al jucătorului care nu poate fi raportat la Mojang.",
-    "chat.tag.system_single_player": "Mesaj al serverului sau mesaj al jucătorului care nu poate fi raportat la Mojang.",
     "multiplayer.unsecureserver.toast.title": "Raportarea chat-ului este opțională",
-    "multiplayer.unsecureserver.toast": "Jucătorii pot folosi moduri pentru a face mesajele lor neraportabile către Mojang",
-    "gui.socialInteractions.tooltip.report": "Raportează jucătorul către Mojang",
     "gui.socialInteractions.narration.report": "Raportează jucătorul %s către Mojang",
-    "gui.socialInteractions.tooltip.report.disabled": "Raportarea chat-ului către Mojang nu este disponibilă în prezent.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "Acest jucător sau server a dezactivat raportarea chat-ului către Mojang.",
-    "gui.abuseReport.message": "Unde ați observat lucrul neadecvat?\nAcest lucru va ajuta Mojang în cercetarea cazului.\nRapoartele sunt anonime fata de server.",
-    "gui.chatReport.describe": "Împărtășirea detaliilor va ajuta Mojang să ia o decizie în cunoștință de cauză. Rețineți că aceste rapoarte nu sunt văzute de administratorii de server.",
-    "gui.abuseReport.describe": "Împărtășirea detaliilor va ajuta Mojang să ia o decizie în cunoștință de cauză. Rețineți că aceste rapoarte nu sunt văzute de administratorii de server.",
-    "options.onlyShowSecureChat": "Ascundere chat modificat",
-    "options.onlyShowSecureChat.tooltip": "Ascunde mesajele de la jucătorii care și-au făcut chat-ul nereportabil pentru Mojang."
+    "options.onlyShowSecureChat": "Ascundere chat modificat"
 }
