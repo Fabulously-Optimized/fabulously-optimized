@@ -1,20 +1,7 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7Explica los reportes del chat con frases simples e iconos§r",
     "chat.disabled.profile.moreInfo": "§cEl chat está restringido por la configuración del perfil.§r En Minecraft 26+ puedes leer el chat y usar comandos.",
-    "restrictions_screen.permission.receive_player_messages.denied": "§6Puedes recibir mensajes de jugadores en la mayoría de los servidores (si se muestra el chat)§r",
-    "chat.tag.modified": "Mensaje de jugador que es notificable a Mojang, pero que ha sido modificado por el servidor. Original:",
-    "chat.tag.not_secure": "Mensaje de jugador que no es notificable a Mojang.",
-    "chat.tag.system": "Mensaje de jugador o de servidor que no es notificable a Mojang.",
-    "chat.tag.system_single_player": "Mensaje de jugador o de servidor que no es notificable a Mojang.",
     "multiplayer.unsecureserver.toast.title": "Reporte de chat es opcional",
-    "multiplayer.unsecureserver.toast": "Los jugadores pueden utilizar mods para que sus mensajes no sean notificables a Mojang",
-    "gui.socialInteractions.tooltip.report": "Reportar al jugador a Mojang",
     "gui.socialInteractions.narration.report": "Reportar al jugador %s a Mojang",
-    "gui.socialInteractions.tooltip.report.disabled": "El reporte de chat de Mojang no está disponible actualmente.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "Este server o jugador ha desactivado el reporte del chat a Mojang.",
-    "gui.abuseReport.message": "¿Dónde observaste el mal comportamiento?\nEsto ayudará a Mojang a investigar tu caso.\nEstos informes no son vistos por los administradores del servidor.",
-    "gui.chatReport.describe": "Compartir más detalles ayudará a Mojang a tomar una decisión mejor informada. Ten en cuenta que estos reportes no son visibles para los administradores del servidor.",
-    "gui.abuseReport.describe": "Compartir más detalles ayudará a Mojang a tomar una decisión mejor informada. Ten en cuenta que estos reportes no son visibles para los administradores del servidor.",
-    "options.onlyShowSecureChat": "Oculta el chat modificado",
-    "options.onlyShowSecureChat.tooltip": "Oculta el chat de los jugadores que han hecho que sus mensajes no sean notificables a Mojang."
+    "gui.abuseReport.message": "¿Dónde observaste el mal comportamiento?\nEsto ayudará a Mojang a investigar tu caso.\n\nEstos informes no son vistos por los administradores del servidor.",
+    "options.onlyShowSecureChat": "Oculta el chat modificado"
 }
