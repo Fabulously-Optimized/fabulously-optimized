@@ -1,20 +1,7 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7Spiega la segnalazione della chat con frasi semplici e icone§r",
     "chat.disabled.profile.moreInfo": "§cLe impostazioni del tuo profilo limitano la chat.§r In Minecraft 26+ sarai in grado di visualizzare la chat e usare comandi.",
-    "restrictions_screen.permission.receive_player_messages.denied": "§6In molti server potrai ricevere messaggi dai giocatori (se la chat è attiva)§r",
-    "chat.tag.modified": "Messaggio del giocatore che può essere segnalato a Mojang, ma che è stato modificato dal server. Originale:",
-    "chat.tag.not_secure": "Messaggio del giocatore che non è segnalabile a Mojang.",
-    "chat.tag.system": "Messaggio del server o del giocatore che non è segnalabile a Mojang.",
-    "chat.tag.system_single_player": "Messaggio del server o del giocatore che non è segnalabile a Mojang.",
     "multiplayer.unsecureserver.toast.title": "La segnalazione della chat è facoltativa",
-    "multiplayer.unsecureserver.toast": "I giocatori possono usare mod per rendere i loro messaggi non segnalabili a Mojang.",
-    "gui.socialInteractions.tooltip.report": "Segnala il giocatore a Mojang",
     "gui.socialInteractions.narration.report": "Segnala il giocatore %s a Mojang",
-    "gui.socialInteractions.tooltip.report.disabled": "La segnalazione dei giocatori a Mojang non è attualmente disponibile.",
-    "gui.socialInteractions.tooltip.report.not_reportable": "Questo giocatore o server ha reso i suoi messaggi non segnalabili a Mojang.",
-    "gui.abuseReport.message": "Dove hai osservato il comportamento scorretto?\nQuesto aiuterà Mojang a studiare il tuo caso.\nQueste segnalazioni non vengono viste dagli amministratori del server.",
-    "gui.chatReport.describe": "Condividere maggiori dettagli aiuterà Mojang a prendere una decisione ben informata. Questa segnalazione non può essere vista dagli amministratori del server.",
-    "gui.abuseReport.describe": "Condividere maggiori dettagli aiuterà Mojang a prendere una decisione ben informata. Questa segnalazione non può essere vista dagli amministratori del server.",
-    "options.onlyShowSecureChat": "Nascondere la chat moddata",
-    "options.onlyShowSecureChat.tooltip": "Nascondi la chat ai giocatori che hanno reso i loro messaggi non segnalabili a Mojang."
+    "gui.abuseReport.message": "Dove hai osservato il comportamento scorretto?\nQuesto aiuterà Mojang a studiare il tuo caso.\n\nQueste segnalazioni non vengono viste dagli amministratori del server.",
+    "options.onlyShowSecureChat": "Nascondere la chat moddata"
 }
