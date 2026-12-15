@@ -1,21 +1,7 @@
 {
-    "fo.resourcePack.chatreportinghelper": "§7用簡單的短語和圖示解釋聊天檢舉§r",
     "chat.disabled.profile.moreInfo": "§c聊天功能受到個人檔案限制。§r在 Minecraft 26 以上版本中，你可以閱讀聊天訊息並使用指令。",
-    "restrictions_screen.permission.receive_player_messages.denied": "§6你可以在大部分伺服器中受到來自玩家的訊息（若有顯示聊天內容）§r",
-    "chat.tag.modified": "玩家訊息可以向 Mojang 提出檢舉，但它被伺服器修改過。原文：",
-    "chat.tag.not_secure": "無法向 Mojang 提出檢舉的玩家訊息。",
-    "chat.tag.system": "無法向 Mojang 提出檢舉的伺服器或玩家訊息。",
-    "chat.tag.system_single_player": "無法向 Mojang 提出檢舉的伺服器或玩家訊息。",
     "multiplayer.unsecureserver.toast.title": "聊天檢舉是可選的",
-    "multiplayer.unsecureserver.toast": "玩家可以使用模組，使他們的訊息無法向 Mojang 提出檢舉",
-    "gui.socialInteractions.tooltip.report": "向 Mojang 檢舉玩家",
     "gui.socialInteractions.narration.report": "向 Mojang 檢舉玩家 %s",
-    "gui.socialInteractions.tooltip.report.disabled": "Mojang 的玩家檢舉服務目前無法使用。",
-    "gui.socialInteractions.tooltip.report.not_reportable": "這個玩家或伺服器使用了某些方法，使他們的訊息無法向 Mojang 提出檢舉。",
-    "gui.abuseReport.message": "您在哪裡觀察到不當行為？\n這有助於我們調查您所提交的個案。\n這些檢舉不會被伺服器管理員看到。",
-    "gui.chatReport.describe": "分享詳細資料有助 Mojang 做出更準確、清楚的判斷。這份檢舉不會被伺服器管理員看到。",
-    "gui.abuseReport.describe": "分享詳細資料有助 Mojang 做出更準確、清楚的判斷。這份檢舉不會被伺服器管理員看到。",
-    "options.onlyShowSecureChat": "隱藏被修改過的訊息",
-    "options.onlyShowSecureChat.tooltip": "隱藏無法向 Mojang 提出檢舉的玩家聊天訊息。",
-    "mco.pdp.private.secure": "• 隱私又安全\n\n\n§l聊天功能§r\n• 具備審核機制的主動自動過濾\n• 玩家訊息可被檢舉\n• 預設啟用不雅字詞過濾器"
+    "gui.abuseReport.message": "您在哪裡觀察到不當行為？\n這有助於我們調查您所提交的個案。\n\n這些檢舉不會被伺服器管理員看到。",
+    "options.onlyShowSecureChat": "隱藏被修改過的訊息"
 }
