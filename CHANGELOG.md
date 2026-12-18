@@ -3,6 +3,21 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 # Deep Freeze (16.x.x)
 
+## 26.4.1
+
+### 16.1.0-alpha.1 (2026-12-18)
+
+Minecraft 26.4.1 brought more fixes for Vulkan and Realms, no more rain in caves! All alpha testers are advised to update.
+
+- Readded Remove Reloading Screen
+- Updated Entity Texture Features, Cubes Without Borders, Fabric API, Iris Shaders, Lithium, Mod Menu, Renice Shot, Skyboxify, Sodium Extra
+- Modpack mods will now be locked from updates and removals by default on CurseForge App
+  - Users can easily differentiate between modpack's mods and added mods, thereby avoiding accidental mod updates or removals
+  - Padlock 🔒 can be clicked on each mod to allow updating, disabling or removing it
+  - This is similar to the default experience on Modrinth App and Prism Launcher
+- Force-enabled: Debugify, Skyboxify
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone
+
 ## 26.4
 
 ### 16.0.0-alpha.3 (2026-12-15)
