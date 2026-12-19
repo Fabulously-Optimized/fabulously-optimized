@@ -155,6 +155,20 @@ Chaos Cubed is here and with it comes the early support for Vulkan graphics API!
 - When enabling Vulkan, a few mods may stop working, e.g. you cannot use Iris Shaders with it
 - OpenGL remains supported and no deprecation deadline has been set
 
+### 14.2.0 (2026-12-19)
+
+- Removed No Chat Reports - taken down on CurseForge by Mojang
+  - The resource pack Chat Reporting Helper will continue to be in the modpack to inform users from within vanilla UIs
+  - See [#1205](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/1205) for details
+- Updated Entity Model Features, Entity Texture Features, Animatica Reloaded, Cloth Config API, Config Manager, Controlify, Cubes Without Borders, Cubes Without Borders, Dynamic FPS, Entity Culling, Fabric API, Fabric Language Kotlin, ImmediatelyFast, Ixeris, LambDynamicLights, Mod Menu, ModernFix-mVUS, MoreCulling, OptiGUI, Polytone, Reese's Sodium Options, Skyboxify, Sodium Extra, Sodium Shadowy Path Blocks, YetAnotherConfigLib, Zoomify
+- Chat Reporting Helper resource pack got a major update with simplified phrasing
+  - When updating from previous version, Mod Menu Helper and Chat Reporting Helper resource packs will get turned off, please re-enable them manually
+- Modpack mods will now be locked from updates and removals by default on CurseForge App
+  - Users can easily differentiate between modpack's mods and added mods, thereby avoiding accidental mod updates or removals
+  - Padlock 🔒 can be clicked on each mod to allow updating, disabling or removing it
+  - This is similar to the default experience on Modrinth App and Prism Launcher
+- Backported some translation updates
+
 ### 14.1.2 (2026-11-01)
 
 - Updated Entity Model Features, Entity Texture Features, Better Block Entities, Cubes Without Borders, Ixeris, Sodium Extra
