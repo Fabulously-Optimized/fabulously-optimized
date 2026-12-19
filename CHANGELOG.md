@@ -53,6 +53,20 @@ Time to start testing the Deep Freeze! Or maybe Deep Burn, as Vulkan is now the 
 
 ## 26.3
 
+### 15.0.0 (2026-12-19)
+
+This update is bringing performance improvements.
+
+Changes between 15.0.0-beta.6 and 15.0.0:
+
+- Updated Entity Model Features, Entity Texture Features, Animatica Refabricated, Cloth Config API, Controlify, Cubes Without Borders, Dynamic FPS, Entity Culling, Fabric API, ImmediatelyFast, Ixeris, LambDynamicLights, Lithium, Mod Menu, ModernFix-mVUS, Polytone, Skyboxify, Sodium Shadowy Path Blocks, YetAnotherConfigLib, Zoomify
+  - Sodium and related mod updates skipped to keep Iris compatible
+- Modpack mods will now be locked from updates and removals by default on CurseForge App
+  - Users can easily differentiate between modpack's mods and added mods, thereby avoiding accidental mod updates or removals
+  - Padlock 🔒 can be clicked on each mod to allow updating, disabling or removing it
+  - This is similar to the default experience on Modrinth App and Prism Launcher
+- Updated Hebrew, Malay (Jawi and Latin) translations
+
 ### 15.0.0-beta.6 (2026-12-06)
 
 - Updated Entity Model Features, Better Block Entities, Fabric API, Fabric Language Kotlin, Iris Shaders, Mod Menu, MoreCulling, Reese's Sodium Options, Sodium, Sodium Extra
@@ -161,6 +175,7 @@ Chaos Cubed is here and with it comes the early support for Vulkan graphics API!
   - The resource pack Chat Reporting Helper will continue to be in the modpack to inform users from within vanilla UIs
   - See [#1205](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/1205) for details
 - Updated Entity Model Features, Entity Texture Features, Animatica Reloaded, Cloth Config API, Config Manager, Controlify, Cubes Without Borders, Cubes Without Borders, Dynamic FPS, Entity Culling, Fabric API, Fabric Language Kotlin, ImmediatelyFast, Ixeris, LambDynamicLights, Mod Menu, ModernFix-mVUS, MoreCulling, OptiGUI, Polytone, Reese's Sodium Options, Skyboxify, Sodium Extra, Sodium Shadowy Path Blocks, YetAnotherConfigLib, Zoomify
+  - Sodium and related mod updates skipped to keep Iris compatible
 - Chat Reporting Helper resource pack got a major update with simplified phrasing
   - When updating from previous version, Mod Menu Helper and Chat Reporting Helper resource packs will get turned off, please re-enable them manually
 - Modpack mods will now be locked from updates and removals by default on CurseForge App
