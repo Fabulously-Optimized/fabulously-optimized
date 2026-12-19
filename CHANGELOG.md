@@ -5,6 +5,13 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 ## 26.4.1
 
+### 16.1.0-alpha.2 (2026-12-19)
+
+- Updated Mod Menu, Skyboxify
+- Updated default F3 screen layout to latest
+- Force-enabled: Debugify
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone
+
 ### 16.1.0-alpha.1 (2026-12-18)
 
 Minecraft 26.4.1 brought more fixes for Vulkan and Realms, no more rain in caves! All alpha testers are advised to update.
