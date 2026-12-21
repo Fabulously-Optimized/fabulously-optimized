@@ -1,4 +1,6 @@
 {
+    "fo.resourcePack.modmenuhelper": "§7 Muestra las funciones del modpack en el menú de mods y en las opciones§r",
+    "modmenu.dropInfo.line1": "§9🛠§r/§8🛠§r - Fabulously Optimized Mod, lista de opciones disponibles",
     "modmenu.dropInfo.line2": "§3§l📥§r - añade un paquete de recursos para ver el efecto",
     "modmenu.summaryTranslation.animatica": "Animaciones personalizadas de OptiFine\n§3§l📥§r§8🛠 (solo opciones avanzadas)",
     "modmenu.summaryTranslation.betterblockentities": "Cofres, señales, camas, etc. más rápidos\n§9🛠§8 En Ajustes de Vídeo: bloques admitidos, animaciones, ...",
@@ -16,6 +18,7 @@
     "modmenu.summaryTranslation.debugify": "Corrige errores, hace la telemetría alternable\n§9🛠§8 Correcciones alternables, ...",
     "modmenu.summaryTranslation.dynamic_fps": "Reduce FPS en segundo plano\n§9🛠§8 Activar mod, restaurar al pasar cursor, ...",
     "modmenu.summaryTranslation.e4mc": "Abre mundos a Internet (como LAN)\n§9🛠§8 Usa y configura mediante \"<lang options.worldOptions.button>\"",
+    "fo.pauseMenu.e4mc": "Jueguen juntos en el modo de un jugador vía %s",
     "modmenu.summaryTranslation.entityculling": "Detiene el renderizado de entidades detrás de paredes\n§9🛠§r§8 Alternar mod, deshabilitar para (bloques)entidades...",
     "modmenu.summaryTranslation.entity_model_features": "Modelos de entidades personalizados de OptiFine\n§3§l📥§r§9🛠§8 Velocidad de actualización, deshabilitar modelos, ...",
     "modmenu.summaryTranslation.entity_texture_features": "Entidades aleatorias y emisivas de OptiFine\n§3§l📥§r§9🛠§8 Criaturas aleatorias, brillo, parpadeo ocular, ...",
@@ -30,13 +33,16 @@
     "modmenu.summaryTranslation.lambdynlights": "Luces dinámicas de OptiFine\n§9🛠§8 Calidad, opciones de entidades, ...",
     "modmenu.summaryTranslation.languagereload": "Cambio de idioma instantáneo, barra de búsqueda\n§9🛠§8 Búsqueda creativa multilingüe, ...",
     "modmenu.summaryTranslation.lithium": "Optimiza física y chunks\n§8🛠 (solo opciones avanzadas)",
+    "modmenu.summaryTranslation.mixintrace": "Ayuda a desarrolladores a diagnosticar crasheos\n§8§m🛠§8 (sin opciones)",
     "modmenu.summaryTranslation.modernfix": "Optimiza velocidad de carga, reduce uso de RAM\n§8🛠 (solo opciones avanzadas)",
     "modmenu.summaryTranslation.modmenu": "Este menú de mods\n§9🛠§8 Posición del botón, filtrado, ordenación, ...",
     "modmenu.summaryTranslation.morechathistory": "Amplía el historial del chat\n§8§m🛠§8 (sin opciones)",
     "modmenu.summaryTranslation.moreculling": "Deja de renderizar caras ocultas de bloques\n§9🛠§8 Activar bloques, marcos de objetos, ...",
     "modmenu.summaryTranslation.optigui": "GUIs personalizadas de OptiFine\n§3§l📥§r§8§m🛠§8 (sin opciones)",
     "modmenu.summaryTranslation.paginatedadvancements": "Pantalla de logros ampliada y lista de requisitos\n§9🛠§8 Visibilidad de requisitos, fijar pestañas, ...",
+    "modmenu.summaryTranslation.polytone": "Colores personalizados de OptiFine\n§9🛠§8 En paquetes de recursos: límite de partículas, paquetes antiguos, ...",
     "modmenu.summaryTranslation.puzzle": "Pantalla de carga personalizada de OptiFine\n§3§l📥§r§9🛠§8 Activar mod, ...",
+    "modmenu.summaryTranslation.reeses-sodium-options": "Ajustes amplios de vídeo\n§9🛠§8 en ajustes de vídeo: diseño",
     "modmenu.summaryTranslation.rrls": "Paquetes de recursos cargan en segundo plano\n§9🛠§8 Velocidad de animación de carga, ...",
     "modmenu.summaryTranslation.skyboxify": "Cielo personalizado de OptiFine\n§3§l📥§r§9🛠§8 Formatos, sol/luna, estrellas, ...",
     "modmenu.summaryTranslation.sodium": "Optimiza renderizado, mejor FPS\n§9🛠§8 En Ajustes de Vídeo: optimizaciones",
@@ -45,5 +51,10 @@
     "modmenu.summaryTranslation.sspb": "Vainilla buscar caminos de tierra\n§9🛠§8 En Ajustes de vídeo: intensidad de sombra, ...",
     "modmenu.summaryTranslation.zoomify": "Zoom manteniendo <keybind zoomify.key.zoom>\n§9🛠§8 Distancia, cámara cinemática, control, ...",
     "fo.resourcePack.fastbettergrass": "§7Hierba Mejorada de OptiFine (rápido)§r\n§4Debe estar primero para funcionar§r",
-    "accessibility.onboarding.screen.narrator": ""
+    "menu.multiplayerOptions.lan": "LAN e Internet",
+    "menu.multiplayerOptions.network.lan.tooltip": "Los jugadores que estén en la misma red pueden unirse a través de LAN; los jugadores de cualquier parte del mundo pueden unirse a través de una dirección que tú compartas.",
+    "accessibility.onboarding.screen.narrator": "",
+    "accessibility.onboarding.screen.title": "§6¡Bienvenidos a §eFabulously Optimized§6!§r\n§f🪟§r Texturas conectadas, luces dinámicas, mejor césped: consulta §7Mods§r\n§e✨§r Shaders y paquetes de recursos espectaculares: solo tienes que §7añadirlos y activarlos§r\n§5🎮§r Compatible con mandos de videojuegos: simplemente §7conéctalos y úsalos§r\n§3🛜§r Juega con amigos, estés donde estés: pulsa §7Opciones del mundo...§r en el modo para un jugador",
+    "pack.dropInfo": "¡Características de paquetes extra soportadas! Mira §fMods§r para obtener información.",
+    "options.languageAccuracyWarning": "§fAyúdanos a traducir el modpack: §7https://download.fo/translate§r"
 }
