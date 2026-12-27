@@ -5,6 +5,15 @@ This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.
 
 ## 26.4.1
 
+### 16.1.0-alpha.3 (2026-12-27)
+
+- Readded OptiGUI, Paginated Advancements
+- Updated Animatica Refabricated, Better Block Entities, Debugify, Fabric API, Forge Config API Port, ImmediatelyFast, ModernFix-mVUS, Text Placeholder API
+- Updated Spanish (Spain, Venezuela), Estonian translations
+- Added Spanish (Argentina, Chile, Equador, Mexico, Uruguay) by copying Spanish (Spain) translations
+  - These languages can and should still be individually translated to match the local dialect best
+- Temporarily removed: e4mc, FastQuit, Language Reload, Puzzle, Polytone
+
 ### 16.1.0-alpha.2 (2026-12-19)
 
 - Updated Mod Menu, Skyboxify
